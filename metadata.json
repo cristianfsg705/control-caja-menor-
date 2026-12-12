@@ -1,0 +1,6 @@
+{
+  "name": "Control de Caja Menor",
+  "description": "Control mensual de caja menor de $500.000 COP: registro de gastos, saldo disponible y resumen por categoría.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
